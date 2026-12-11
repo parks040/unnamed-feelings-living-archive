@@ -8,9 +8,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;400;500;600&family=Fraunces:opsz,wght,SOFT@9..144,300..400,0..100&display=swap">
 <style>
+@font-face{font-family:"Fraunces UF";src:url("media/fonts/fraunces-var.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
 :root{
+  --title-weight: 300; --title-soft: 0; --title-opsz: 9; /* title font settings */
   --bg:#000000; --fg:#ffffff; --muted:#999999;
-  --soft:"Fraunces","Iowan Old Style",Georgia,serif;
+  --soft:"Fraunces UF","Fraunces","Iowan Old Style",Georgia,serif;
   --small:"Commissioner","Helvetica Neue",Helvetica,Arial,sans-serif;
   --gutter-l:max(16px, env(safe-area-inset-left, 0px));
   --gutter-r:max(16px, env(safe-area-inset-right, 0px));
@@ -31,7 +34,7 @@ body{color:var(--fg);font-family:var(--small);-webkit-font-smoothing:antialiased
 .bar a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px}
 main{padding-left:var(--gutter-l);padding-right:var(--gutter-r);padding-block:calc(env(safe-area-inset-top,0px) + 140px) 160px}
 .wrap{max-width:40rem;margin-left:max(0px, calc((100% - 1244px) / 2))}
-h1{margin:0 0 40px;font-family:var(--soft);font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144,"wght" 300;background:linear-gradient(180deg,#fff 0%,#fff 35%,#a8a8a8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;font-size:clamp(36px,5vw,72px);line-height:1.05;letter-spacing:-.02em}
+h1{margin:0 0 40px;font-family:var(--soft);font-weight:var(--title-weight);font-variation-settings:"SOFT" var(--title-soft),"opsz" var(--title-opsz),"wght" var(--title-weight);padding:.06em .04em .18em;margin-left:-.04em;font-size:clamp(36px,5vw,72px);line-height:1.05;letter-spacing:-.02em}
 .about-body{display:flex;flex-direction:column;gap:18px}
 .about-body em{font-style:italic;padding-right:.12em}
 .about-refs{margin-top:56px;padding-top:16px;border-top:1px solid #333;display:flex;flex-direction:column;gap:6px}

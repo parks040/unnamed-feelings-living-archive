@@ -10,6 +10,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Inter+Tight:wght@400&family=Commissioner:wght@300;400;500&family=Fraunces:opsz,wght,SOFT@9..144,300..400,0..100&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
+@font-face{font-family:"Fraunces UF";src:url("media/fonts/fraunces-var.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
 /* Layout: black exhibition space, 12-col editorial grid, one chapter per screen, artworks keep their own color */
 :root{
   --bg:#000000;
@@ -19,7 +21,7 @@
   --panel:#111111;
   --sans:"Instrument Sans","InOut",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --input:"Input Sans","InputSans","Input","Input Mono","Helvetica Neue",Helvetica,Arial,sans-serif;
-  --soft:"Fraunces","Iowan Old Style",Georgia,serif;
+  --soft:"Fraunces UF","Fraunces","Iowan Old Style",Georgia,serif;
   --grotesk:"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
   --small:"Commissioner","Helvetica Neue",Helvetica,Arial,sans-serif;
@@ -124,7 +126,7 @@ html body #lines > .hand-note{margin-top:-16px}
 .rule-list li::marker{color:var(--muted);font-variant-numeric:tabular-nums}
 html body .lines-now{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
 .lines-now p{margin:0}
-.question{font-family:var(--soft);font-weight:300;font-variation-settings:"SOFT" 100,"wght" 300;font-size:clamp(22px,2.4vw,32px);line-height:1.25;color:var(--fg);max-width:32ch}
+.question{font-family:var(--soft);font-weight:var(--title-weight);font-variation-settings:"SOFT" var(--title-soft),"wght" var(--title-weight);font-size:clamp(22px,2.4vw,32px);line-height:1.25;color:var(--fg);max-width:32ch}
 .lines-src{display:flex;flex-direction:column;gap:6px;padding-top:16px;border-top:1px solid var(--line)}
 .lines-src a{color:var(--fg)}
 @media (max-width:720px){ .refs,.hand-pair,.rule-list{grid-template-columns:1fr} .rule-list{grid-auto-flow:row;grid-template-rows:none} }
@@ -347,7 +349,7 @@ html body #ascii > .asc-full{width:calc(100% + var(--gutter-l) + var(--gutter-r)
 #specimen{--sec-w:min(var(--frame-w,84vw), calc((100svh - 240px) * 1.545))}
 #typeface{--sec-w:min(var(--frame-w,84vw), calc((100svh - 240px) * 1.545))}
 .limit-head{display:flex;flex-direction:column;gap:12px}
-.limit h2{margin:0;font-family:var(--soft);font-weight:300;font-variation-settings:"SOFT" 100,"wght" 300;font-size:clamp(26px,3.4vw,48px);line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+.limit h2{margin:0;font-family:var(--soft);font-weight:var(--title-weight);font-variation-settings:"SOFT" var(--title-soft),"wght" var(--title-weight);font-size:clamp(26px,3.4vw,48px);line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,3vw,40px);align-items:start}
 .work{margin:0;display:flex;flex-direction:column;gap:12px;min-width:0}
 .work img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:0.695;object-fit:cover;object-position:center}
@@ -399,7 +401,23 @@ html body #typeface > .tester{margin-top:0}
 
 
 /* title: thin high-contrast Fraunces in every browser, soft white-to-gray fade */
-html body .opening h1{font-weight:300;font-variation-settings:"SOFT" 100,"opsz" 144,"wght" 300;background:linear-gradient(180deg,#ffffff 0%,#ffffff 35%,#a8a8a8 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+html body .opening h1{font-weight:var(--title-weight);font-variation-settings:"SOFT" var(--title-soft),"opsz" var(--title-opsz),"wght" var(--title-weight);color:var(--fg);padding:.06em .04em .18em;margin-bottom:-.18em}
+html body .opening h1{white-space:nowrap;font-size:min(clamp(36px,9.6vw,168px), calc(var(--frame-w, 84vw) / 8.3))}
+
+/* ===== TITLE FONT SETTINGS: change these numbers only ===== */
+:root{
+  --title-weight: 300;   /* 100 thin ... 300 light ... 400 regular ... 900 black */
+  --title-soft: 0;       /* 0 sharp serifs ... 100 soft, rounded */
+  --title-opsz: 9;       /* 9 wide, soft, even strokes ... 144 narrow, high contrast */
+}
+
+/* header + title at narrower widths */
+.bar > .label, .bar-r{white-space:nowrap;flex-shrink:0}
+.bar-r{display:flex;align-items:center}
+.bar-r .about-link:first-child{margin-left:0}
+@media (max-width:1180px){ .index{display:none} }
+html body .opening-inner{min-width:0;max-width:100%}
+html body .opening h1{max-width:100%;font-size:min(clamp(36px,9.6vw,168px), calc(var(--frame-w, 84vw) / 8.3), calc((100vw - var(--gutter-l) - var(--gutter-r)) / 8.4))}
 </style>
 
 <header class="bar">
