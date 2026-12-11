@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Inter+Tight:wght@400&family=Commissioner:wght@300;400;500&family=Fraunces:opsz,wght,SOFT@9..144,300..400,0..100&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-@font-face{font-family:"Fraunces UF";src:url("media/fonts/fraunces-var.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Fraunces Title";src:url("media/fonts/fraunces-title.woff2?v=3") format("woff2");font-weight:100 900;font-style:normal;font-display:block}
 
 /* Layout: black exhibition space, 12-col editorial grid, one chapter per screen, artworks keep their own color */
 :root{
@@ -21,7 +21,7 @@
   --panel:#111111;
   --sans:"Instrument Sans","InOut",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --input:"Input Sans","InputSans","Input","Input Mono","Helvetica Neue",Helvetica,Arial,sans-serif;
-  --soft:"Fraunces UF","Fraunces","Iowan Old Style",Georgia,serif;
+  --soft:"Fraunces Title","Iowan Old Style",Georgia,serif;
   --grotesk:"Helvetica Neue",Helvetica,"Inter Tight",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
   --small:"Commissioner","Helvetica Neue",Helvetica,Arial,sans-serif;
@@ -418,6 +418,9 @@ html body .opening h1{white-space:nowrap;font-size:min(clamp(36px,9.6vw,168px), 
 @media (max-width:1180px){ .index{display:none} }
 html body .opening-inner{min-width:0;max-width:100%}
 html body .opening h1{max-width:100%;font-size:min(clamp(36px,9.6vw,168px), calc(var(--frame-w, 84vw) / 8.3), calc((100vw - var(--gutter-l) - var(--gutter-r)) / 8.4))}
+
+/* static title font: no variable settings needed */
+h1,h2,.question,.opening h1{font-optical-sizing:none!important;font-variation-settings:normal!important;font-synthesis:none}
 </style>
 
 <header class="bar">
