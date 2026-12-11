@@ -27,12 +27,17 @@ body{color:var(--fg);font-family:var(--small);-webkit-font-smoothing:antialiased
   background:linear-gradient(var(--bg) 40%, transparent)}
 .bar a{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg);text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .bar a:hover{opacity:.7}
+.bar-r{display:flex;gap:24px}
 .bar a[aria-current="page"]{text-decoration:underline;text-underline-offset:6px}
 main{padding-left:var(--gutter-l);padding-right:var(--gutter-r);padding-block:calc(env(safe-area-inset-top,0px) + 140px) 160px}
 .wrap{max-width:40rem;margin-left:max(0px, calc((100% - 1244px) / 2))}
 h1{margin:0 0 40px;font-family:var(--soft);font-weight:300;font-variation-settings:"SOFT" 100;font-size:clamp(36px,5vw,72px);line-height:1.05;letter-spacing:-.02em}
 .about-body{display:flex;flex-direction:column;gap:18px}
-.about-body em{font-style:italic}
+.about-body em{font-style:italic;padding-right:.12em}
+.about-refs{margin-top:56px;padding-top:16px;border-top:1px solid #333;display:flex;flex-direction:column;gap:6px}
+.about-refs p{margin:0;font-size:14px;font-weight:300;line-height:1.6;color:var(--muted)}
+.about-refs .h{color:var(--fg);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.about-refs a{color:var(--fg)}
 .about-body p{margin:0;font-size:16px;font-weight:300;line-height:1.75;color:var(--fg)}
 @media (min-width:900px){ .about-body p{font-size:17px} }
 </style>
@@ -40,20 +45,25 @@ h1{margin:0 0 40px;font-family:var(--soft);font-weight:300;font-variation-settin
 <body>
 <header class="bar">
   <a href="index.html">Somin Park</a>
-  <a href="about.html" aria-current="page">About</a>
+  <span class="bar-r"><a href="index.html">Index</a><a href="process.html">Process</a><a href="about.html" aria-current="page">About</a></span>
 </header>
 <main>
   <div class="wrap">
     <h1>Unnamed Feelings</h1>
     <div class="about-body">
-      <p>I’ve always been someone who feels things deeply. I’m sensitive to emotions, not only my own but also those of the people around me. I tend to notice subtle changes in how people feel, and I naturally try to understand their perspectives and experiences.</p>
-      <p>But throughout my life, I’ve often felt that while I try to understand others, I am not always understood in the same way. Sometimes, I wish people could see and experience the world the way I do, even just for a moment. I think this desire to be understood is one of the most personal reasons why I started <em>Unnamed Feelings</em>.</p>
-      <p>I also feel that many people go through their daily lives without taking the time to truly recognize or explore their emotions. We often simplify our feelings into a few familiar words, overlooking the subtle, complicated emotions that exist beneath them. A single feeling is never just one thing, and I believe there is so much more to our emotional experiences than we usually acknowledge.</p>
-      <p>Through this project, I want people to slow down and look more deeply into their own emotions, including the ones they may have overlooked or never had the words to describe.</p>
-      <p>I believe that the more deeply we experience and understand our emotions, the richer our perception of the world can become. When we become more attentive to what we feel, we may also become more sensitive to the small, beautiful things around us, such as the warmth of sunlight, a gentle breeze, someone’s voice, or a fleeting moment that might otherwise go unnoticed. I believe emotional richness can bring a deeper sense of appreciation and gratitude toward everyday life.</p>
-      <p>Beyond understanding ourselves, I hope this awareness can extend toward others. Everyone experiences the world differently, and I want people to recognize that their own perspective is not the only way of seeing or feeling.</p>
-      <p>Ultimately, <em>Unnamed Feelings</em> comes from both my desire to be understood and my hope that others will learn to understand themselves and one another more deeply.</p>
-      <p>I don’t want to tell people what they should feel. I want to create a space where they can discover feelings they didn’t know they had, appreciate the quiet beauty of ordinary moments, and perhaps see the world and each other with a little more empathy.</p>
+      <p>I have always experienced emotions intensely. There is often so much happening within me that I struggle to translate it into words. Whenever I failed to articulate what I was feeling, I experienced a profound sense of frustration. Over time, I became quieter. I found myself listening rather than speaking, aware that even when others attempted to understand me, language could not fully communicate the complexity of my interior experiences.</p>
+      <p><em>Unnamed Feelings</em> began with a desire to see what I could not say. I wanted to make the entangled thoughts and emotions within me visible, not necessarily to explain them to others, but to understand them myself. I began developing a nonverbal visual system through a diary-like practice of recording and drawing my emotional experiences as they occurred.</p>
+      <p>On September 12, 2026, I was diagnosed with epidemic keratoconjunctivitis, an eye infection that temporarily impaired my vision and led to a prolonged period of isolation. During this period of fear, loneliness, and uncertainty, I turned inward and immersed myself in drawing and documenting my feelings. Although my initial archive ends on September 14, I continued drawing, gradually discovering that visualizing my emotions was not only a means of expression but also a way of understanding and coping with them.</p>
+      <p>This experience transformed the direction of my research. I began asking what could become knowable about ourselves through the act of representation. By recording, classifying, and externalizing my feelings, I began to recognize patterns in my emotional life: what brought me comfort, what caused anxiety, what made me happy, and how seemingly contradictory emotions could coexist.</p>
+      <p>My research draws upon Louise Bourgeois’s use of abstraction and repetition as ways of understanding and coping with her emotions. During periods of insomnia, Bourgeois repeatedly drew simple lines, creating a visual diary of her emotional experiences. She stated, “To alleviate anxiety we retreat from the world to the comfort of the object, and to this object we attribute great value and power.” Her practice resonated deeply with my own experience of finding emotional comfort through drawing. John Koenig’s <em>The Dictionary of Obscure Sorrows</em> further informed my investigation into emotional experiences that exceed existing vocabulary.</p>
+      <p>Another significant influence was <em>Dear Data</em> by Giorgia Lupi and Stefanie Posavec. Over fifty-two weeks, the designers collected personal data from their everyday lives, translated their observations into hand-drawn visualizations, and exchanged postcards accompanied by decoding keys. They argue that “we can use data to become more humane and to connect with ourselves and others at a deeper level.” I was particularly drawn to how their practice transformed ordinary, often overlooked experiences into structured visual information. Their approach inspired me to explore how personal emotional records could become a visual system that extends beyond individual experience.</p>
+      <p>Ultimately, <em>Unnamed Feelings</em> investigates visual systems not simply as instruments of communication, but as instruments of inquiry. Through drawing, translation, classification, and participation, the project explores how making the invisible visible might deepen our understanding of ourselves and others. Even when another person cannot fully understand our feelings, we may still develop the means to recognize, acknowledge, and care for our own interior lives.</p>
+    </div>
+    <div class="about-refs">
+      <p class="h">References</p>
+      <p>The Museum of Modern Art, “<a href="https://lb.moma.org/themes/abstraction" target="_blank" rel="noopener">Abstraction</a>” and “<a href="https://lb.moma.org/themes/objects" target="_blank" rel="noopener">Objects</a>,” <em>Louise Bourgeois: The Complete Prints &amp; Books</em>.</p>
+      <p>John Koenig, <em>The Dictionary of Obscure Sorrows</em> (Simon &amp; Schuster, 2021).</p>
+      <p>Giorgia Lupi and Stefanie Posavec, “<a href="https://www.dear-data.com/theproject" target="_blank" rel="noopener">The Project</a>,” <em>Dear Data</em>.</p>
     </div>
   </div>
 </main>
